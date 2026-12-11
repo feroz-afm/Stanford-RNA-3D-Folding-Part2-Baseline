@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Stanford RNA 3D Folding Part 2 Baseline">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="1" stop-color="#1b2a5e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g transform="translate(900,30)">
+    <path d="M0 0 C 80 40, 80 80, 0 120 S -80 200, 0 240" stroke="#f97316" stroke-width="5" fill="none"/>
+    <path d="M120 0 C 40 40, 40 80, 120 120 S 200 200, 120 240" stroke="#38bdf8" stroke-width="5" fill="none"/>
+    <g stroke="#cbd5e1" stroke-width="3" opacity="0.7">
+      <line x1="28" y1="20" x2="92" y2="20"/><line x1="55" y1="50" x2="65" y2="50"/>
+      <line x1="28" y1="100" x2="92" y2="100"/><line x1="-28" y1="140" x2="148" y2="140"/>
+      <line x1="-50" y1="180" x2="170" y2="180"/><line x1="-28" y1="220" x2="148" y2="220"/>
+    </g>
+    <g fill="#f97316"><circle cx="0" cy="0" r="7"/><circle cx="0" cy="120" r="7"/><circle cx="0" cy="240" r="7"/></g>
+    <g fill="#38bdf8"><circle cx="120" cy="0" r="7"/><circle cx="120" cy="120" r="7"/><circle cx="120" cy="240" r="7"/></g>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="70" y="80" font-size="18" font-weight="600" fill="#7dd3fc" letter-spacing="2">KAGGLE · STANFORD RNA 3D FOLDING PART 2</text>
+    <text x="70" y="150" font-size="52" font-weight="800" fill="#ffffff">RNA 3D Structure Prediction</text>
+    <text x="70" y="200" font-size="26" fill="#cbd5e1">Template-based baseline · sequence → C1′ coordinates</text>
+    <text x="70" y="245" font-size="20" fill="#fb923c">Alignment · Geometric constraints · Best-of-5 ensemble</text>
+  </g>
+</svg>
