@@ -83,3 +83,13 @@ Details: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)
 - ⚠️ The notebook **did not compute a TM-score**. `make evaluate` adds an approximate best-of-5 TM-score on the validation set.
 
 Full analysis: [`docs/RESULTS.md`](docs/RESULTS.md)
+
+## 🗂️ Dataset
+
+| File | Content |
+|---|---|
+| `train_sequences.csv` / `train_labels.csv` | 5,716 RNAs with C1′ coordinates |
+| `validation_*` | 28 targets with reference structures |
+| `test_sequences.csv` | 28 targets to predict |
+
+Source: [Kaggle competition data](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2/data). See [`docs/DATASET.md`](docs/DATASET.md).
