@@ -25,3 +25,12 @@ This repository is a complete, explainable **baseline** for that task:
 5. **Submit**: write a ready-to-upload `submission.csv` with 5 models per target.
 
 The original Kaggle notebook is now a tested Python package (`src/rna3d`) with scripts for EDA, prediction and validation scoring.
+
+## 💡 Why This Project
+
+- **Biology & medicine**: RNA structure underpins RNA therapeutics, mRNA vaccine design, antiviral targets and synthetic biology.
+- **An open problem**: unlike proteins, RNA has few solved structures, and deep learning still struggles, so strong *baselines* matter.
+- **A reference to beat**: a valid end-to-end pipeline and a clear method make it easy to measure whether a fancier model actually helps.
+- **Learning**: hands-on practice with sequence alignment, 3D geometry, ensembles and structure metrics.
+
+More: [`docs/MOTIVATION.md`](docs/MOTIVATION.md) · [`docs/COMPETITION.md`](docs/COMPETITION.md)
