@@ -113,3 +113,34 @@ Stanford-RNA-3D-Folding-Part2-Baseline/
 ├── tests/              # 19 unit tests
 └── data/               # competition CSVs go here (not committed)
 ```
+
+## 🚀 Quick Start
+
+```bash
+git clone https://github.com/feroz-afm/Stanford-RNA-3D-Folding-Part2-Baseline
+cd Stanford-RNA-3D-Folding-Part2-Baseline
+pip install -r requirements.txt
+make data       # download competition data (Kaggle CLI)
+make eda        # composition + distance plots
+make predict    # outputs/submission.csv
+make evaluate   # approximate best-of-5 TM-score on validation
+```
+
+```python
+from rna3d.data import load_competition, process_labels
+from rna3d.predict import predict_rna_structures
+
+d = load_competition("data/stanford-rna-3d-folding-2")
+coords = process_labels(d["train_labels"])
+models = predict_rna_structures("GGGAAACCCUUU", "demo", d["train_seqs"], coords)
+print(len(models), models[0].shape)   # 5 (12, 3)
+```
+
+Or open the [notebook on Kaggle](https://www.kaggle.com/code/mdferozahmedafm/stanford-rna-3d-folding-part2-baseline).
+
+## 🧪 Testing
+
+```bash
+pip install -r requirements-dev.txt
+make test   # data, alignment, gap filling, refinement, de novo, submission format, TM-score, plots
+```
