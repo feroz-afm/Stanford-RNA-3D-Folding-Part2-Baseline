@@ -11,3 +11,17 @@
   <a href="https://www.kaggle.com/code/mdferozahmedafm/stanford-rna-3d-folding-part2-baseline"><img src="https://img.shields.io/badge/Kaggle-Notebook-20BEFF?logo=kaggle&logoColor=white" alt="Kaggle"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow" alt="MIT"></a>
 </p>
+
+## 📌 Overview
+
+RNA molecules do their jobs (catalysis, gene regulation, viral replication) through the **3D shapes** they fold into. The **Stanford RNA 3D Folding Part 2** Kaggle challenge asks: given only a nucleotide sequence, predict the x, y, z position of every residue's **C1′ atom**, as **five candidate models**, scored by best-of-5 **TM-score**.
+
+This repository is a complete, explainable **baseline** for that task:
+
+1. **Find templates**: globally align the query against 5,716 training RNAs with known structures, respecting the temporal cutoff.
+2. **Transfer coordinates**: copy the template's C1′ positions onto aligned residues, then interpolate or extend the gaps.
+3. **Refine**: confidence-aware constraints for backbone step length, steric clashes and light base pairing.
+4. **Fill the ensemble**: when fewer than 5 templates exist, add physically plausible **de novo** folds.
+5. **Submit**: write a ready-to-upload `submission.csv` with 5 models per target.
+
+The original Kaggle notebook is now a tested Python package (`src/rna3d`) with scripts for EDA, prediction and validation scoring.
