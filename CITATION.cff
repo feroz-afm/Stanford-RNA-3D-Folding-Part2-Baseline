@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Stanford RNA 3D Folding Part 2: Template-Based Baseline"
+authors:
+  - family-names: Ahmed
+    given-names: Md Feroz
+    email: ferozahmedafm@gmail.com
+    affiliation: "Pundra University of Science & Technology"
+repository-code: "https://github.com/feroz-afm/Stanford-RNA-3D-Folding-Part2-Baseline"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-12
+keywords: [RNA, 3D structure prediction, template-based modeling, bioinformatics, Kaggle]
