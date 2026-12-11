@@ -1,43 +1,13 @@
-# Stanford-RNA-3D-Folding-Part2-Baseline
-This project presents a baseline deep learning approach for the Stanford RNA 3D Folding problem. The goal is to predict RNA tertiary structure using only nucleotide sequence information. It serves as a reference implementation for benchmarking advanced architectures and future improvements.
+<p align="center"><img src="assets/banner.svg" alt="RNA 3D Structure Prediction" width="100%"></p>
 
+<h1 align="center">Stanford RNA 3D Folding Part 2: Template-Based Baseline</h1>
 
-# Stanford RNA 3D Folding – Part 2 (Baseline)
+<p align="center"><b>Predicting RNA 3D structure (C1′ coordinates) from sequence alone, using template search, geometric refinement and a 5-model ensemble</b></p>
 
-This repository contains a baseline implementation for the **Stanford RNA 3D Folding** problem, focusing on predicting RNA tertiary structure from sequence information.
-
-##  Overview
-Predicting RNA 3D structure is a challenging task that relies on identifying spatial patterns using only nucleotide sequences. In this notebook, a **baseline deep learning approach** is implemented to establish a reference performance for further experimentation and improvements.
-
-##  Dataset
-- Dataset: Stanford RNA 3D Folding (Kaggle)
-- Input: RNA sequences
-- Target: 3D structural coordinates
-- Task Type: Regression / Structure prediction
-
-##  Methods Used-
-- PyTorch-based deep learning pipeline
-- Baseline neural network architecture
-- Standard training and validation workflow
-- Loss monitoring and evaluation metrics
-
-##  Results
-This baseline model provides a starting point for:
-- Comparing advanced architectures
-- Exploring attention-based or transformer models
-- Improving feature engineering and loss functions
-
-##  Future Improvements
-- Incorporating transformer-based architectures
-- Adding structural constraints
-- Hyperparameter tuning
-- Ensemble approaches
-
-##  Notebook 
-Kaggle Notebook:  
-https://www.kaggle.com/code/mdferozahmedafm/stanford-rna-3d-folding-part2-baseline
-
-##  Author
-**Md Feroz Ahmed**  
-GitHub: https://github.com/feroz-afm  
-Kaggle: https://www.kaggle.com/mdferozahmedafm
+<p align="center">
+  <a href="https://github.com/feroz-afm/Stanford-RNA-3D-Folding-Part2-Baseline/actions/workflows/ci.yml"><img src="https://github.com/feroz-afm/Stanford-RNA-3D-Folding-Part2-Baseline/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Biopython-alignment-2e7d32" alt="Biopython">
+  <a href="https://www.kaggle.com/code/mdferozahmedafm/stanford-rna-3d-folding-part2-baseline"><img src="https://img.shields.io/badge/Kaggle-Notebook-20BEFF?logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow" alt="MIT"></a>
+</p>
