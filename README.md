@@ -93,3 +93,23 @@ Full analysis: [`docs/RESULTS.md`](docs/RESULTS.md)
 | `test_sequences.csv` | 28 targets to predict |
 
 Source: [Kaggle competition data](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2/data). See [`docs/DATASET.md`](docs/DATASET.md).
+
+## 📁 Project Structure
+
+```
+Stanford-RNA-3D-Folding-Part2-Baseline/
+├── notebooks/          # original Kaggle notebook with outputs
+├── src/rna3d/          # reusable package
+│   ├── data.py         #   load CSVs, labels → coordinate arrays, composition
+│   ├── templates.py    #   global alignment + temporal-cutoff template search
+│   ├── geometry.py     #   coordinate transfer, gap filling, refinement, de novo fold
+│   ├── predict.py      #   5-model ensemble + submission writer
+│   ├── metrics.py      #   Kabsch superposition + approximate TM-score
+│   └── plots.py        #   EDA and 3D ensemble figures
+├── scripts/            # download_data.sh · eda.py · predict.py · evaluate.py
+├── configs/            # default.yaml (all constants used)
+├── results/figures/    # figures from the notebook run
+├── docs/               # motivation, competition, dataset, method, results, limitations, …
+├── tests/              # 19 unit tests
+└── data/               # competition CSVs go here (not committed)
+```
