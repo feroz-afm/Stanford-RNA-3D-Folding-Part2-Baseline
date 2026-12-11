@@ -1,0 +1,12 @@
+# Values used in the notebook (see src/rna3d/config.py)
+data_dir: data/stanford-rna-3d-folding-2
+n_predictions: 5
+alignment: {match: 2, mismatch: -1, gap_open: -10, gap_extend: -0.5}
+max_length_diff: 0.5          # skip templates whose length differs by > 50 %
+geometry:
+  seq_min_dist: 5.5           # C1'-C1' consecutive distance window (Angstrom)
+  seq_max_dist: 6.5
+  clash_dist: 3.8             # minimum non-consecutive C1'-C1' distance
+  pair_dist: 10.5             # generic Watson-Crick C1'-C1' distance
+constraint_strength: "0.8 * (1 - min(similarity, 0.8))"
+template_noise_std: "max(0.05, 0.8 - similarity)"
