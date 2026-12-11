@@ -144,3 +144,21 @@ Or open the [notebook on Kaggle](https://www.kaggle.com/code/mdferozahmedafm/sta
 pip install -r requirements-dev.txt
 make test   # data, alignment, gap filling, refinement, de novo, submission format, TM-score, plots
 ```
+
+## ⚠️ Limitations
+
+- There is no TM-score in the original notebook, so its accuracy is not measured here.
+- Results are not reproducible as written (unseeded noise, Python `hash()` seeds). The package fixes both.
+- The distance plot shows `Mean: nan` because missing coordinates are not dropped.
+- Geometry rules are heuristic, base pairing is guessed from complementarity only, and only one reference structure per training RNA is used.
+- It is slow (~88 min), because every query is aligned against every template in pure Python.
+
+Details: [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md)
+
+## 🛣️ Future Work
+
+- [ ] Faster template search (k-mer prefilter, MMseqs2 / Infernal)
+- [ ] Secondary-structure-aware folding (ViennaRNA, EternaFold) to place helices correctly
+- [ ] Learned models: RhoFold+, trRosettaRNA-style distance prediction, or an AlphaFold 3 baseline
+- [ ] Smarter ensemble selection (cluster models, rank by predicted quality)
+- [ ] Report official US-align TM-scores on validation
