@@ -162,3 +162,11 @@ Details: [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md)
 - [ ] Learned models: RhoFold+, trRosettaRNA-style distance prediction, or an AlphaFold 3 baseline
 - [ ] Smarter ensemble selection (cluster models, rank by predicted quality)
 - [ ] Report official US-align TM-scores on validation
+
+## 📚 Related Work
+
+- **Template / fragment modelling**: ModeRNA (Rother et al., 2011) · RNAComposer (Popenda et al., 2012) · FARFAR2 (Watkins et al., 2020)
+- **Deep learning**: trRosettaRNA (Wang et al., 2023) · RhoFold+ (Shen et al., 2024) · AlphaFold 3 (Abramson et al., 2024) · CASP15 RNA assessment (Das et al., 2023)
+- **Tools & metrics**: Needleman–Wunsch (1970) · Biopython (Cock et al., 2009) · Kabsch (1976) · TM-score (Zhang & Skolnick, 2004) · US-align (Zhang et al., 2022)
+
+Full list: [`docs/RELATED_WORK.md`](docs/RELATED_WORK.md)
