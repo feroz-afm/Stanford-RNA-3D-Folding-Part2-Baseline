@@ -34,3 +34,24 @@ The original Kaggle notebook is now a tested Python package (`src/rna3d`) with s
 - **Learning**: hands-on practice with sequence alignment, 3D geometry, ensembles and structure metrics.
 
 More: [`docs/MOTIVATION.md`](docs/MOTIVATION.md) · [`docs/COMPETITION.md`](docs/COMPETITION.md)
+
+## 🔬 Method
+
+```
+sequence ─▶ align vs 5,716 training RNAs (before temporal_cutoff) ─▶ top-5 templates
+        ─▶ copy C1′ coords + fill gaps ─▶ confidence-aware refinement + noise ─┐
+        ─▶ (if < 5 templates) de novo fold ─▶ refinement ─────────────────────┴─▶ 5 models ─▶ submission.csv
+```
+
+| Component | Details |
+|---|---|
+| Alignment | Global (Needleman–Wunsch style): match +2, mismatch −1, gap −10 / −0.5; length difference ≤ 50 % |
+| Similarity | score / (2 × shorter length) |
+| Refinement strength | `0.8 × (1 − min(similarity, 0.8))`, so good templates are barely changed |
+| Constraints | C1′ step 5.5–6.5 Å · clash < 3.8 Å · base-pair C1′ ≈ 10.5 Å |
+| Ensemble noise | σ = max(0.05, 0.8 − similarity) Å |
+| De novo fallback | helical start + 3.5–4.5 Å random walk biased toward complementary bases |
+
+> ℹ️ This is **template-based modelling, not a neural network**. An earlier version of this README wrongly called it a PyTorch deep-learning pipeline.
+
+Details: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)
