@@ -170,3 +170,26 @@ Details: [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md)
 - **Tools & metrics**: Needleman–Wunsch (1970) · Biopython (Cock et al., 2009) · Kabsch (1976) · TM-score (Zhang & Skolnick, 2004) · US-align (Zhang et al., 2022)
 
 Full list: [`docs/RELATED_WORK.md`](docs/RELATED_WORK.md)
+
+## 👨‍💻 Author
+
+**Md Feroz Ahmed**, AI Engineer & Researcher · CSE, Pundra University of Science & Technology
+
+🌐 [Portfolio](https://feroz-portfolio-h82y.vercel.app/) · ✉️ [ferozahmedafm@gmail.com](mailto:ferozahmedafm@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/md-feroz-ahmed-8126b53aa/) · 📊 [Kaggle](https://www.kaggle.com/mdferozahmedafm) · 🐙 [GitHub](https://github.com/feroz-afm)
+
+## 📝 Citation
+
+```bibtex
+@software{ahmed2026rna3dbaseline,
+  author = {Ahmed, Md Feroz},
+  title  = {Stanford RNA 3D Folding Part 2: Template-Based Baseline},
+  year   = {2026},
+  url    = {https://github.com/feroz-afm/Stanford-RNA-3D-Folding-Part2-Baseline}
+}
+```
+
+## 📄 License
+
+[MIT](LICENSE). Competition data belongs to the organizers and follows Kaggle's competition rules.
+
+<p align="center"><sub>⭐ Star the repo if it helps your RNA folding work!</sub></p>
