@@ -55,3 +55,31 @@ sequence ─▶ align vs 5,716 training RNAs (before temporal_cutoff) ─▶ top
 > ℹ️ This is **template-based modelling, not a neural network**. An earlier version of this README wrongly called it a PyTorch deep-learning pipeline.
 
 Details: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)
+
+## 📊 Results
+
+| Output | Value |
+|---|---|
+| Test targets predicted | **28**, × 5 models each |
+| Training templates searched | 5,716 |
+| Mean / median template similarity | **0.182 / 0.108** |
+| Runtime (Kaggle CPU) | ~88 min |
+| Submission | valid `submission.csv`, no missing coordinates |
+
+<table>
+<tr>
+<td width="50%"><img src="results/figures/template_similarity.png" alt="Template similarity"><p align="center"><sub>Template similarity of the top-5 hits per test target</sub></p></td>
+<td width="50%"><img src="results/figures/base_composition.png" alt="Base composition"><p align="center"><sub>Nucleotide composition: train is G-rich</sub></p></td>
+</tr>
+<tr>
+<td colspan="2"><img src="results/figures/predictions_9IWF.png" alt="Predicted ensemble for 9IWF"><p align="center"><sub>Five predicted C1′ models for target 9IWF (69 nt)</sub></p></td>
+</tr>
+</table>
+
+**Key findings**
+- **Templates are usually weak**: the median similarity is ~0.11, so most targets have no close homolog, and the models lean on refinement and de novo folds.
+- A few targets have **near-identical templates (~0.92)**, where coordinate transfer should be accurate.
+- Consecutive C1′ distances cluster at **~6 Å**, which justifies the backbone constraint.
+- ⚠️ The notebook **did not compute a TM-score**. `make evaluate` adds an approximate best-of-5 TM-score on the validation set.
+
+Full analysis: [`docs/RESULTS.md`](docs/RESULTS.md)
